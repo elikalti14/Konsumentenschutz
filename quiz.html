@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsumentenschutz Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Konsumentenschutzrecht Quiz</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="beispiele.html" class="active">Beispiele</a></li>
+                <li><a href="glossar.html">Glossar</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <section class="quiz-container fade-in">
+            <h1>Quiz: Konsumentenschutzrecht</h1>
+            <div id="quiz">
+                <p id="question" style="padding-top: 2rem;"></p>
+                <div class="buttons" style="padding-top: 1rem;">
+                    <button id="yesBtn">Ja</button>
+                    <button id="noBtn">Nein</button>
+                </div>
+                <p id="feedback"></p>
+            </div>
+            <div id="result" style="display:none;">
+                <h2>Quiz beendet!</h2>
+                <p id="score"></p>
+                <button onclick="restartQuiz()">Neu starten</button>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Konsumentenschutzrecht | Alle Rechte vorbehalten</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>
